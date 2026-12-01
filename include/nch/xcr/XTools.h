@@ -60,6 +60,7 @@ public:
     /// @param btn The mouse button to press and release
     static void mouseClick(int btn = 1);
     static void activateWindow(uint32_t winID);
+    static void setWindowPos(uint32_t winID, const nch::Vec2i& pos);
     static void shrinkWindowTopLeft(uint32_t winID);
     static void wmMaximizeWindow(uint32_t winID);
     static void wmKillWindow(uint32_t winID);

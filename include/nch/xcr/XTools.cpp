@@ -221,6 +221,9 @@ void XTools::activateWindow(uint32_t winID)
     Shell::exec(cmd.str());
 }
 
+void XTools::setWindowPos(uint32_t winID, const nch::Vec2i& pos) {
+    Shell::exec(nch::cat("xdotool windowmove ", winID, " ", pos.x, " ", pos.y));
+}
 void XTools::shrinkWindowTopLeft(uint32_t winID)
 {
     std::stringstream cmd;
